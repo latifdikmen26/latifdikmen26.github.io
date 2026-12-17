@@ -186,7 +186,7 @@ function kur(l){dil=l;const d=T[l];document.documentElement.lang=l;
 document.querySelectorAll("[data-t]").forEach(e=>e.innerHTML=d[e.dataset.t]);
 document.querySelectorAll(".dil button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
 const s=d.serit.map(x=>`<span>${x}</span><span>✦</span>`).join("");document.getElementById("serit").innerHTML=s+s;
-document.getElementById("tel").innerHTML=[1,2,3,4,5,6,7].map(i=>`<div class="tel"><img src="img/${l}${i}.webp" alt=""></div>`).join("");
+document.getElementById("tel").innerHTML=[1,2,3,4,5,6,7].map(i=>`<div class="tel"><img src="img/${l}${i}.webp?v=2" alt=""></div>`).join("");
 document.getElementById("kartlar").innerHTML=SEHIR.map((c,i)=>`<div class="kp" style="--r:${[-6,4,-3,7,-5,3,-7,5,-2,6][i]}deg"><img src="img/k_${c[0]}.webp" alt="${c[1]}"><span>${c[1]}</span></div>`).join("");
 try{localStorage.setItem("dil",l)}catch(e){}}
 document.querySelectorAll(".dil button").forEach(b=>b.onclick=()=>kur(b.dataset.l));
